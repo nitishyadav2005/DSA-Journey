@@ -34,7 +34,6 @@ class Solution {
             int level = front.level;
             if(front.level != curLevel){
                 curLevel++;
-                list.add(new ArrayList<>());
             }
             if(level == list.size()) {
                 list.add(new ArrayList<>());
