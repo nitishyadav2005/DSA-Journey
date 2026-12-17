@@ -277,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0125-valid-palindrome) |
+| [0257-binary-tree-paths](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0387-first-unique-character-in-a-string) |
@@ -506,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0257-binary-tree-paths) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Doubly-Linked List
 |  |
@@ -598,6 +600,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
@@ -610,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0257-binary-tree-paths) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -619,4 +623,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0112-path-sum](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0226-invert-binary-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
