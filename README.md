@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0441-arranging-coins) |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/nitishyadav2005/DSA-Journey/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
