@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0048-rotate-image) |
+| [0171-excel-sheet-column-number](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0263-ugly-number) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0125-valid-palindrome) |
+| [0171-excel-sheet-column-number](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0171-excel-sheet-column-number) |
 | [0257-binary-tree-paths](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/nitishyadav2005/DSA-Journey/tree/master/0345-reverse-vowels-of-a-string) |
